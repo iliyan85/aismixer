@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AISMixer | Research</title>
+  <link rel="canonical" href="https://aismixer.net/research/">
+  <meta name="description" content="Research from the AISMixer project on maritime data and secure telemetry, including the UDPSEC paper accepted for oral presentation at ISAS 2026.">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#0b1220">
+  <meta name="color-scheme" content="light dark">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AISMixer">
+  <meta property="og:title" content="AISMixer | Research">
+  <meta property="og:description" content="Research from the AISMixer project on maritime data and secure telemetry, including the UDPSEC paper accepted for oral presentation at ISAS 2026.">
+  <meta property="og:url" content="https://aismixer.net/research/">
+  <meta property="og:image" content="https://aismixer.net/assets/img/aismixer-social-preview-1280x640.png">
+  <meta property="og:image:secure_url" content="https://aismixer.net/assets/img/aismixer-social-preview-1280x640.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta property="og:image:alt" content="AISMixer AIS stream processing and routing platform overview">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="bg_BG">
+  <meta property="og:locale:alternate" content="ro_RO">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AISMixer | Research">
+  <meta name="twitter:description" content="Research from the AISMixer project on maritime data and secure telemetry, including the UDPSEC paper accepted for oral presentation at ISAS 2026.">
+  <meta name="twitter:image" content="https://aismixer.net/assets/img/aismixer-social-preview-1280x640.png">
+  <meta name="twitter:image:alt" content="AISMixer AIS stream processing and routing platform overview">
+
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" href="/assets/css/styles.css" as="style">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+
+  <link rel="alternate" hreflang="en" href="https://aismixer.net/research/">
+  <link rel="alternate" hreflang="bg" href="https://aismixer.net/bg/research/">
+  <link rel="alternate" hreflang="ro" href="https://aismixer.net/ro/research/">
+  <link rel="alternate" hreflang="x-default" href="https://aismixer.net/research/">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <nav class="nav" aria-label="Primary navigation">
+    <div class="container nav-inner">
+      <a class="brand" href="../" aria-label="AISMixer home">
+        <span class="logo" aria-hidden="true">🛰️</span>
+        <span class="brand-name">AISMixer</span>
+        <span class="chip">AIS stream platform</span>
+      </a>
+      <div class="toggles">
+        <nav class="language-switcher" aria-label="Language">
+          <a class="language-link is-current" href="/research/" lang="en" hreflang="en" aria-current="page">
+            <img class="language-flag" src="/assets/img/flags/eu.svg" alt="" aria-hidden="true">
+            <span>English</span>
+          </a>
+          <a class="language-link" href="/bg/research/" lang="bg" hreflang="bg">
+            <img class="language-flag" src="/assets/img/flags/bg.svg" alt="" aria-hidden="true">
+            <span>Български</span>
+          </a>
+          <a class="language-link" href="/ro/research/" lang="ro" hreflang="ro">
+            <img class="language-flag" src="/assets/img/flags/ro.svg" alt="" aria-hidden="true">
+            <span>Română</span>
+          </a>
+        </nav>
+        <a class="btn" href="../#community">Community</a>
+        <a class="btn" href="https://github.com/iliyan85/aismixer/wiki" target="_blank" rel="noopener">GitHub Wiki</a>
+        <a class="btn" href="https://github.com/iliyan85/aismixer" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container research" id="main-content">
+    <header class="section">
+      <h1>Research</h1>
+      <p class="lead">AISMixer combines software engineering with research into maritime data processing, secure telemetry and distributed information systems. This section presents research contributions and scientific conference participation related to the project.</p>
+    </header>
+
+    <article class="section" id="isas-2026" aria-labelledby="isas-2026-title">
+      <header class="section-heading">
+        <p class="eyebrow"><a href="#isas-2026">ISAS 2026</a> · Announcement · <time datetime="2026-12-03">3 December 2026</time></p>
+        <h2 id="isas-2026-title">UDPSEC: Design and Implementation of an Application-Integrated Secure Transport Protocol for AIS/NMEA Data</h2>
+        <p class="section-intro">Iliyan Iliev, Ivaylo Keremidarski · Paper ID 125</p>
+      </header>
+
+      <div class="two-col">
+        <div>
+          <h3>Presentation overview</h3>
+          <p>The presentation will introduce the problem of securing AIS/NMEA telemetry exchanged between remote receiving stations and data-processing services.</p>
+          <p>It will outline the design and implementation of UDPSEC, with an emphasis on peer authentication, encrypted datagram transport and its integration into the AISMixer data path.</p>
+          <p>The work connects protocol design with a practical software implementation for AIS/NMEA data exchange.</p>
+          <p>UDPSEC lets AISMixer authenticate the receiving station that forwarded an AIS report. Verifying the authenticity of the underlying AIS observation requires separate evidence.</p>
+        </div>
+        <aside class="card" aria-labelledby="isas-2026-details">
+          <h3 id="isas-2026-details">Conference details</h3>
+          <p>10th International Symposium on Innovative Approaches in Smart Technologies (ISAS 2026)</p>
+          <p><time datetime="2026-12-04">4</time>–<time datetime="2026-12-05">5 December 2026</time> · Ankara, Türkiye · Virtual</p>
+          <dl>
+            <dt>Status</dt>
+            <dd>Accepted for oral presentation</dd>
+            <dt>Presenter</dt>
+            <dd>Iliyan Iliev</dd>
+            <dt>Online oral presentation</dt>
+            <dd><time datetime="2026-12-05">5 December 2026</time> · Session 5.2, Room 2</dd>
+          </dl>
+        </aside>
+      </div>
+
+      <p class="boundary-note">This announcement will be updated after the presentation with a summary and further research-related information.</p>
+      <div class="links" role="group" aria-label="Official sources">
+        <a href="https://www.isassymposium.org/">ISAS 2026 symposium website</a>
+        <a href="https://set-science.com/org/isas2026/accepted_papers_list.php">List of accepted papers</a>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 AISMixer project</span>
+      <nav class="footer-links" aria-label="Footer links">
+        <a href="https://github.com/iliyan85/aismixer" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://github.com/iliyan85/aismixer/wiki" target="_blank" rel="noopener">Wiki</a>
+        <a href="https://github.com/iliyan85/aismixer/discussions" target="_blank" rel="noopener">Discussions</a>
+        <a href="https://github.com/iliyan85/aismixer/issues" target="_blank" rel="noopener">Issues</a>
+        <a href="https://github.com/iliyan85/aismixer/blob/main/LICENSE" target="_blank" rel="noopener">License</a>
+        <a href="mailto:iliyan85@gmail.com?subject=AISMixer%20contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

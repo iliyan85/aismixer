@@ -28,4 +28,25 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://aismixer.net/research/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aismixer.net/research/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://aismixer.net/bg/research/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://aismixer.net/ro/research/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aismixer.net/research/"/>
+  </url>
+  <url>
+    <loc>https://aismixer.net/bg/research/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aismixer.net/research/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://aismixer.net/bg/research/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://aismixer.net/ro/research/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aismixer.net/research/"/>
+  </url>
+  <url>
+    <loc>https://aismixer.net/ro/research/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aismixer.net/research/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://aismixer.net/bg/research/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://aismixer.net/ro/research/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aismixer.net/research/"/>
+  </url>
 </urlset>

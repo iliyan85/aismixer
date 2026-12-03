@@ -396,6 +396,36 @@ a:focus-visible {
   font-size: 18px;
 }
 
+.research h1 {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 4rem);
+  line-height: 1.1;
+  letter-spacing: -.035em;
+  hyphens: auto;
+  overflow-wrap: anywhere;
+}
+
+.research .two-col {
+  align-items: start;
+}
+
+.research h3 {
+  margin: 0 0 8px;
+}
+
+.research dl {
+  margin: 16px 0 0;
+}
+
+.research dt {
+  margin-top: 10px;
+  font-weight: 700;
+}
+
+.research dd {
+  margin: 0;
+}
+
 .video-frame {
   width: 100%;
   max-width: 880px;
@@ -837,6 +867,10 @@ footer {
     width: 100%;
     padding: 8px 6px;
     font-size: 13px;
+  }
+
+  .nav-research {
+    grid-column: 1 / -1;
   }
 
   .hero {
